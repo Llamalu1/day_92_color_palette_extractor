@@ -1,0 +1,125 @@
+/* === General layout === */
+body {
+    background-color: #f9fafb;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+/* === Card container (rename this so it doesn't affect all .container elements) === */
+.home-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 40px 50px;
+    max-width: 800px;
+    width: 90%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* === Headings === */
+h2 {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #198754;
+    margin-top: 30px;
+    font-weight: 500;
+}
+
+/* === Form === */
+form {
+    margin-bottom: 30px;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+button[type="submit"] {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #83CBFB;
+}
+
+/* === Divider === */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 30px 0;
+}
+
+/* Header polish */
+.bg-header {
+    background-color: #E6D8C3;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    backdrop-filter: saturate(140%) blur(2px);
+}
+
+/* --- COLOR BOX STYLING --- */
+.color-box {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    display:block; /*Ensure it's displayed as a block */
+}
+
+.color-box:hover {
+    transform: scale(1.05);
+}
+
+/* --- WRAPPER + OVERLAY TEXT --- */
+.color-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.color-label {
+    position: absolute;
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Perfect centering */
+    background: rgba(0, 0, 0, 0.8); /* Slightly more opaque for better readability */
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+    z-index: 10;
+    user-select: text; /*Allows selection and copying */
+    pointer-events: auto;
+}
+
+/* --- SHOW LABEL ON HOVER --- */
+.color-wrapper:hover .color-label {
+    opacity: 1;
+}

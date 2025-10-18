@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Color Palette Extractor{% endblock %}</title>
+    <!-- Bootstrap CSS (optional, no JS needed) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!--link to external CSS-->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<header class="py-4 shadow-sm mb-4 bg-header text-white" >
+    <nav class="container">
+        <a href="{{ url_for('index') }}" class="text-primary text-decoration-none">Home</a>
+
+    </nav>
+</header>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+<main class="home-container mb-5 flex-grow-1">
+    {% block content %}{% endblock %}
+</main>
+
+<footer class="py-4 mt-auto bg-light border-top custom-footer"
+        style="background-image: url('{{url_for('static', filename='images/rainbow.svg')}}')">
+    <div class="container text-center small text-muted">
+        <p>&copy; {{ current_year }} Color Palette Extractor</p>
+    </div>
+</footer>
+</body>
+</html>

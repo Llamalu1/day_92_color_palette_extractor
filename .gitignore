@@ -1,0 +1,32 @@
+
+---
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+
+# macOS system files
+.DS_Store
+
+# Uploaded files
+static/uploads/*
+
+# Flask cache / compiled templates
+instance/
+*.log
+
+# Environment variables
+.env
